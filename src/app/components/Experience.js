@@ -34,11 +34,11 @@ export default function Experience() {
 
       <div className="relative z-10 max-w-6xl mx-auto px-6">
         {/* Titre */}
-        <div className="mb-16">
+        <div className="flex flex-col justify-center text-center md:text-left">
           <p className="uppercase tracking-widest text-sm text-gray-400 mb-3">
             Parcours professionnel
           </p>
-          <h2 className="text-4xl md:text-5xl font-extrabold">
+          <h2 className="text-4xl md:text-6xl font-extrabold leading-tight mb-6">
             Expériences{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-400">
               professionnelles

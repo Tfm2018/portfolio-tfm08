@@ -2,7 +2,7 @@ export default function Projects() {
   return (
     <section
       id="projects"
-      className="relative min-h-screen flex items-center bg-neutral-950 text-white overflow-hidden"
+      className="relative min-h-screen pt-28 md:pt-32 flex items-center bg-neutral-950 text-white overflow-hidden"
     >
       {/* Glow décoratif similaire au Hero */}
       <div className="absolute -top-40 -left-40 w-[500px] h-[500px] bg-purple-600/30 rounded-full blur-3xl"></div>
@@ -11,7 +11,7 @@ export default function Projects() {
       <div className="relative z-10 max-w-6xl mx-auto px-6 w-full grid md:grid-cols-2 gap-16">
 
         {/* Colonne gauche */}
-        <div className="flex flex-col justify-center">
+        <div className="flex flex-col justify-center text-center md:text-left">
           <p className="text-sm uppercase tracking-widest text-gray-400 mb-4">
             Réalisations
           </p>
@@ -20,7 +20,7 @@ export default function Projects() {
             Projets<br />sélectionnés
           </h2>
 
-          <p className="text-gray-300 max-w-md leading-relaxed">
+          <p className="text-gray-300 max-w-md mx-auto md:mx-0 leading-relaxed">
             Des projets concrets orientés automatisation, systèmes embarqués
             et développement logiciel, avec une approche ingénieur
             et orientée solution.

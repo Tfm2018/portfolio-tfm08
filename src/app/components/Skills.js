@@ -31,9 +31,9 @@ export default function Skills() {
 
   return (
     <section id="skills" className="bg-neutral-950 text-white py-24">
-      <div className="max-w-6xl mx-auto px-6">
+      <div className="flex flex-col justify-center text-center md:text-left">
         
-        <h2 className="text-4xl font-bold mb-12">
+        <h2 className="text-4xl md:text-6xl font-extrabold leading-tight mb-6">
           Compétences
         </h2>
 
